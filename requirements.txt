@@ -1,0 +1,7 @@
+requests
+PyJWT
+urllib3
+python-dotenv
+Flask
+flask-cors
+protobuf
